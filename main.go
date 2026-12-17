@@ -24,10 +24,12 @@ func main() {
 	}
 	lenth := len(numbers)
 	avg := average(lenth)
+	maxNum := maximumNumber(numbers)
 	fmt.Printf("len %T", len(numbers))
 	fmt.Println("your input numbers ", numbers)
 	fmt.Println("sum of all numbers :", sum)
 	fmt.Println("average: ", avg)
+	fmt.Println("maximum", maxNum)
 }
 
 func average(lenth int) float64 {
@@ -39,4 +41,18 @@ func sumAllNumbers(number int) int {
 	result := sum + number
 	sum = result
 	return sum
+}
+
+func maximumNumber(numbers []int) int {
+	max := 0
+
+	for _, num := range numbers {
+
+		if num > max {
+			max = num
+		}
+
+	}
+	return max
+
 }
