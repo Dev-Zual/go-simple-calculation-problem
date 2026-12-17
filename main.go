@@ -10,7 +10,7 @@ func main() {
 		fmt.Println("can't get number")
 		return
 	}
-	if sliceLength < 0 {
+	if sliceLength <= 0 {
 		fmt.Println("enter a valid positiv number")
 		return
 	}
